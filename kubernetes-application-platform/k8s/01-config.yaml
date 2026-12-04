@@ -1,0 +1,10 @@
+# Settings that aren't secret. The password lives in a Secret made by hand (step 5), never in Git.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: items-config
+  namespace: items
+data:
+  POSTGRES_USER: app
+  POSTGRES_DB: items
+  REDIS_URL: redis://cache:6379/0

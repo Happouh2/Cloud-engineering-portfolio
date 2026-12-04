@@ -1,0 +1,5 @@
+# A namespace is a folder for everything this app owns, so it's easy to find and easy to delete.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: items
